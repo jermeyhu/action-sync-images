@@ -39,22 +39,21 @@ jobs:
       run: |
         #!/usr/bin/env bash
         # NAS
-         # docker pull enterpilot/gomodel:latest && docker tag enterpilot/gomodel:latest registry.cn-hangzhou.aliyuncs.com/jermey/gomodel:latest && docker push registry.cn-hangzhou.aliyuncs.com/jermey/gomodel:latest
-         skopeo copy docker://docker.io/whyour/qinglong:latest docker://registry.cn-hangzhou.aliyuncs.com/jermey/qinglong:latest
+         skopeo copy docker://docker.io/whyour/qinglong:2.24.0 docker://registry.cn-hangzhou.aliyuncs.com/jermey/qinglong:2.24。0
          skopeo copy docker://docker.io/anujdatar/cups:25.01.01 docker://registry.cn-hangzhou.aliyuncs.com/jermey/cups:25.01.01
-         skopeo copy docker://docker.io/easytier/easytier:latest docker://registry.cn-hangzhou.aliyuncs.com/jermey/easytier:latest
-         skopeo copy docker://docker.io/filebrowser/filebrowser:latest docker://registry.cn-hangzhou.aliyuncs.com/jermey/filebrowser:latest
+         skopeo copy docker://docker.io/easytier/easytier:v2.7.1 docker://registry.cn-hangzhou.aliyuncs.com/jermey/easytier:v2.7.1
+         skopeo copy docker://docker.io/filebrowser/filebrowser:v2 docker://registry.cn-hangzhou.aliyuncs.com/jermey/filebrowser:v2
          skopeo copy docker://docker.io/ugeek/webdav:amd64  docker://registry.cn-hangzhou.aliyuncs.com/jermey/webdav:amd64
-         skopeo copy docker://docker.io/qbittorrentofficial/qbittorrent-nox:latest  docker://registry.cn-hangzhou.aliyuncs.com/jermey/qbittorrent-nox:latest
+         skopeo copy docker://docker.io/qbittorrentofficial/qbittorrent-nox:5.3.1-1  docker://registry.cn-hangzhou.aliyuncs.com/jermey/qbittorrent-nox:5.3.1-1
          skopeo copy docker://docker.io/dockurr/samba:4.22  docker://registry.cn-hangzhou.aliyuncs.com/jermey/samba:4.22
-         skopeo copy docker://docker.io/zhiweio/picseal:latest  docker://registry.cn-hangzhou.aliyuncs.com/jermey/picseal:latest
+         skopeo copy docker://docker.io/zhiweio/picseal:v1.0.0  docker://registry.cn-hangzhou.aliyuncs.com/jermey/picseal:v1.0.0
          skopeo copy docker://docker.io/marcobaobao/yt-dlp-webui:latest  docker://registry.cn-hangzhou.aliyuncs.com/jermey/yt-dlp-webui:latest
          skopeo copy docker://docker.io/photoview/photoview:2 docker://registry.cn-hangzhou.aliyuncs.com/jermey/photoview:2
-         skopeo copy docker://docker.io/mariadb:lts docker://registry.cn-hangzhou.aliyuncs.com/jermey/mariadb:lts
-         skopeo copy docker://docker.io/henrygd/beszel:latest docker://registry.cn-hangzhou.aliyuncs.com/jermey/beszel:latest
-         skopeo copy docker://docker.io/henrygd/beszel-agent:alpine docker://registry.cn-hangzhou.aliyuncs.com/jermey/beszel-agent:alpine
-         skopeo copy docker://ghcr.io/gethomepage/homepage:latest docker://registry.cn-hangzhou.aliyuncs.com/jermey/homepage:latest
-         skopeo copy docker://lscr.io/linuxserver/jellyfin:latest docker://registry.cn-hangzhou.aliyuncs.com/jermey/jellyfin:latest
+         skopeo copy docker://docker.io/mariadb:12 docker://registry.cn-hangzhou.aliyuncs.com/jermey/mariadb:12
+         skopeo copy docker://docker.io/henrygd/beszel:0 docker://registry.cn-hangzhou.aliyuncs.com/jermey/beszel:0
+         skopeo copy docker://docker.io/henrygd/beszel-agent:0 docker://registry.cn-hangzhou.aliyuncs.com/jermey/beszel-agent:0
+         skopeo copy docker://ghcr.io/gethomepage/homepage:v2 docker://registry.cn-hangzhou.aliyuncs.com/jermey/homepage:v2
+         skopeo copy docker://lscr.io/linuxserver/jellyfin:12.4ubu2604-ls61 docker://registry.cn-hangzhou.aliyuncs.com/jermey/jellyfin:12.4ubu2604-ls61
          skopeo copy docker://docker.io/calciumion/new-api:latest docker://registry.cn-hangzhou.aliyuncs.com/jermey/new-api:latest
          skopeo copy docker://docker.io/mzz2017/v2raya:latest docker://registry.cn-hangzhou.aliyuncs.com/jermey/v2raya:latest
          
@@ -65,9 +64,9 @@ jobs:
          # skopeo copy docker://docker.io/casbin/casvisor docker://registry.cn-hangzhou.aliyuncs.com/jermey/casvisor
          # skopeo copy docker://docker.io/milvusdb/milvus:v2.5.5 docker://registry.cn-hangzhou.aliyuncs.com/jermey/milvus:v2.5.5
          # skopeo copy docker://docker.io/velero/velero:v1.17.2  docker://registry.cn-hangzhou.aliyuncs.com/jermey/velero:v1.17.2
-         skopeo copy docker://docker.io/openresty/openresty:1.31.9.1-alpine-fat docker://registry.cn-hangzhou.aliyuncs.com/jermey/openresty:1.31.9.1-alpine-fat
+         # skopeo copy docker://docker.io/openresty/openresty:1.31.9.1-alpine-fat docker://registry.cn-hangzhou.aliyuncs.com/jermey/openresty:1.31.9.1-alpine-fat
          # skopeo copy docker://docker.io/velero/velero-plugin-for-aws:v1.14.0 docker://registry.cn-hangzhou.aliyuncs.com/jermey/velero-plugin-for-aws:v1.14.0
-         skopeo copy docker://ghcr.io/ggml-org/llama.cpp:server-cuda docker://registry.cn-hangzhou.aliyuncs.com/jermey/llama.cpp:server-cuda
+         # skopeo copy docker://ghcr.io/ggml-org/llama.cpp:server-cuda docker://registry.cn-hangzhou.aliyuncs.com/jermey/llama.cpp:server-cuda
          # skopeo copy docker://docker.io/ultralytics/ultralytics:latest-export docker://registry.cn-hangzhou.aliyuncs.com/jermey/ultralytics:latest-export
          # skopeo copy docker://docker.io/library/redis:8.8.2 docker://registry.cn-hangzhou.aliyuncs.com/jermey/redis:8.8.2
          # skopeo copy docker://ghcr.io/tencentcloud/octop:1.0.2 docker://registry.cn-hangzhou.aliyuncs.com/jermey/octop:1.0.2
