@@ -39,7 +39,7 @@ jobs:
       run: |
         #!/usr/bin/env bash
         # NAS
-         skopeo copy docker://docker.io/whyour/qinglong:2.24.0 docker://registry.cn-hangzhou.aliyuncs.com/jermey/qinglong:2.24。0
+         skopeo copy docker://docker.io/whyour/qinglong:2.24.0 docker://registry.cn-hangzhou.aliyuncs.com/jermey/qinglong:2.24.0
          skopeo copy docker://docker.io/anujdatar/cups:25.01.01 docker://registry.cn-hangzhou.aliyuncs.com/jermey/cups:25.01.01
          skopeo copy docker://docker.io/easytier/easytier:v2.7.1 docker://registry.cn-hangzhou.aliyuncs.com/jermey/easytier:v2.7.1
          skopeo copy docker://docker.io/filebrowser/filebrowser:v2 docker://registry.cn-hangzhou.aliyuncs.com/jermey/filebrowser:v2
