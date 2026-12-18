@@ -71,7 +71,7 @@ jobs:
          # skopeo copy docker://docker.io/library/redis:8.8.2 docker://registry.cn-hangzhou.aliyuncs.com/jermey/redis:8.8.2
          # skopeo copy docker://ghcr.io/tencentcloud/octop:1.0.2 docker://registry.cn-hangzhou.aliyuncs.com/jermey/octop:1.0.2
          # skopeo copy docker://docker.io/library/python:3.13-bookworm docker://registry.cn-hangzhou.aliyuncs.com/jermey/python:3.13-bookworm
-         # skopeo copy docker://docker.io/library/matomo:latest docker://registry.cn-hangzhou.aliyuncs.com/jermey/matomo:latest
-         skopeo copy docker://docker.io/onlyoffice/communityserver:12.9.1.1989 docker://registry.cn-hangzhou.aliyuncs.com/jermey/communityserver:12.9.1.1989
-         skopeo copy docker://docker.io/onlyoffice/documentserver:8.1 docker://registry.cn-hangzhou.aliyuncs.com/jermey/documentserver:8.1
-         skopeo copy docker://docker.io/onlyoffice/controlpanel:3.5.2.530 docker://registry.cn-hangzhou.aliyuncs.com/jermey/controlpanel:3.5.2.530
+         skopeo copy docker://docker.io/library/matomo:latest docker://registry.cn-hangzhou.aliyuncs.com/jermey/matomo:latest
+         # skopeo copy docker://docker.io/onlyoffice/communityserver:12.9.1.1989 docker://registry.cn-hangzhou.aliyuncs.com/jermey/communityserver:12.9.1.1989
+         # skopeo copy docker://docker.io/onlyoffice/documentserver:8.1 docker://registry.cn-hangzhou.aliyuncs.com/jermey/documentserver:8.1
+         # skopeo copy docker://docker.io/onlyoffice/controlpanel:3.5.2.530 docker://registry.cn-hangzhou.aliyuncs.com/jermey/controlpanel:3.5.2.530
