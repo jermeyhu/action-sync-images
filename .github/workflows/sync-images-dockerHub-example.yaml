@@ -59,7 +59,7 @@ jobs:
          
          
         # Inventec
-         # skopeo copy docker://docker.io/bluenviron/mediamtx:1.23.0 docker://registry.cn-hangzhou.aliyuncs.com/jermey/mediamtx:1.23.0
+         skopeo copy docker://docker.io/bluenviron/mediamtx:1.23.0 docker://registry.cn-hangzhou.aliyuncs.com/jermey/mediamtx:1.23.0
          # skopeo copy docker://docker.io/vllm/vllm-openai:v0.34.0 docker://registry.cn-hangzhou.aliyuncs.com/jermey/vllm-openai:v0.34.0
          # skopeo copy docker://docker.io/casbin/casvisor docker://registry.cn-hangzhou.aliyuncs.com/jermey/casvisor
          # skopeo copy docker://docker.io/milvusdb/milvus:v2.5.5 docker://registry.cn-hangzhou.aliyuncs.com/jermey/milvus:v2.5.5
